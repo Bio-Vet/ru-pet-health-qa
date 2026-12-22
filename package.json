@@ -1,7 +1,7 @@
 {
   "name": "ru-pet-health-qa",
-  "version": "1.3.3",
-  "description": "Russian pet-health Q&A corpus with vet-written answers (BioVet clinic network)",
+  "version": "1.4.0",
+  "description": "Russian pet-health Q&A corpus from the BioVet clinic network knowledge base",
   "type": "module",
   "main": "data/qa.json",
   "exports": {

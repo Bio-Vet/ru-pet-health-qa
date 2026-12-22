@@ -1,21 +1,23 @@
 # ru-pet-health-qa
 
-**Russian pet-health Q&A corpus with veterinarian-written answers** —
-3 678 question–answer pairs extracted from the vet-reviewed knowledge base
-of the [BioVet](https://bio.vet) clinic network (Moscow, 21 clinics, 24/7,
+**Russian pet-health Q&A corpus from the knowledge base of a veterinary
+clinic network** —
+3 736 question–answer pairs from the public knowledge base of the
+[BioVet](https://bio.vet) clinic network (Moscow, 21 clinics, 24/7,
 in-house laboratory). Every pair carries a species tag, a category and the
-source URL of the live article it came from.
+URL of the live page it belongs to.
 
-> **Status: 1.0 — vet-reviewed.** All source articles passed veterinary review
-> at publication; a 70-pair control sample was re-reviewed by licensed
-> veterinarians of the BioVet clinic network (Moscow, 20 clinics, 24/7) on
-> 25 Aug 2026 — 3 corrections found and applied to both the dataset and the
-> source articles.
+> **Review status (22 Dec 2026).** About 1 380 pairs belong to pages signed off
+> by BioVet veterinarians in review rounds since August 2026; about 1 570 to
+> pages that carry an earlier review date. The remaining pairs (service pages and
+> information about the clinics) have not been through a review round yet.
+> A control sample was re-read by BioVet veterinarians on 25 Aug 2026
+> (3 corrections, applied to the dataset and the source articles). Nine
+> vaccination answers still describe the earlier two-dose course for puppies
+> and kittens and will change after a pending veterinary review.
 
-To our knowledge this is the **first non-synthetic, vet-verified pet-health
-Q&A corpus in Russian** (and one of very few in any language): existing
-public sets are LLM-generated. Use cases: RAG over veterinary content,
-eval sets for Russian LLMs, intent/NER training, research.
+Use cases: RAG over veterinary content, eval sets for Russian LLMs,
+intent/NER training, research.
 
 ## Data
 
@@ -23,11 +25,18 @@ One file — [`data/qa.json`](data/qa.json): `meta` + `items[]` with
 `id`, `question`, `answer` (Russian), `species`
 (`dog | cat | rabbit | rodent | bird | reptile | ferret | general`),
 `category` (`bolezni` diseases · `simptomy` symptoms · `privivki`
-vaccination · `porody` breeds · `uhod` care · `services` · `voprosy` misc),
+vaccination · `porody` breeds · `uhod` care · `services` · `voprosy` misc ·
+`other` nutrition, lab norms, calculators, clinics and laboratory),
 `source_url`, `article`.
 
-Coverage: cat 1 012 · dog 923 · general 794 · rodent 279 · bird 227 ·
-rabbit 213 · reptile 188 · ferret 73.
+`origin` is present only in pairs added straight from the FAQ section of an
+article reviewed by BioVet veterinarians (`page-faq`, ids start with `faq-`).
+Prices in answers come from the BioVet price list on the release date
+(`meta.updated`); home-visit fares are the partner service's tariff. What
+changed in each release is in `meta.changelog`.
+
+Coverage: cat 1 026 · dog 954 · general 713 · rodent 279 · bird 232 ·
+rabbit 209 · reptile 193 · ferret 130.
 
 ## License
 
