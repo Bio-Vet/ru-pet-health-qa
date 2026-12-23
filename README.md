@@ -14,8 +14,8 @@ URL of the live page it belongs to.
 > A control sample was re-read by BioVet veterinarians on 25 Aug 2026
 > (3 corrections, applied to the dataset and the source articles). Nine
 > vaccination answers still describe the earlier two-dose course for puppies
-> and kittens and will change after a pending veterinary review. The 184 answers
-> about emergencies and home visits corrected in 1.4.1–1.4.4 follow the clinic
+> and kittens and will change after a pending veterinary review. The 186 answers
+> about emergencies and home visits corrected in 1.4.1–1.4.5 follow the clinic
 > network's rule "life at risk — straight to the nearest clinic"; BioVet
 > veterinarians have yet to confirm the new wording.
 
