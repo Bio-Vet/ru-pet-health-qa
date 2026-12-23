@@ -7,14 +7,17 @@ clinic network** —
 in-house laboratory). Every pair carries a species tag, a category and the
 URL of the live page it belongs to.
 
-> **Review status (22 Dec 2026).** About 1 380 pairs belong to pages signed off
+> **Review status (23 Dec 2026).** About 1 360 pairs belong to pages signed off
 > by BioVet veterinarians in review rounds since August 2026; about 1 570 to
 > pages that carry an earlier review date. The remaining pairs (service pages and
 > information about the clinics) have not been through a review round yet.
 > A control sample was re-read by BioVet veterinarians on 25 Aug 2026
 > (3 corrections, applied to the dataset and the source articles). Nine
 > vaccination answers still describe the earlier two-dose course for puppies
-> and kittens and will change after a pending veterinary review.
+> and kittens and will change after a pending veterinary review. The 165 answers
+> about emergencies and home visits corrected in 1.4.1 follow the clinic
+> network's rule "life at risk — straight to the nearest clinic"; BioVet
+> veterinarians have yet to confirm the new wording.
 
 Use cases: RAG over veterinary content, eval sets for Russian LLMs,
 intent/NER training, research.
