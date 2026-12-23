@@ -3,7 +3,7 @@
   "name": "ru-pet-health-qa",
   "description": "Russian pet-health Q&A corpus: owner-facing questions and answers from the public knowledge base of the BioVet clinic network (Moscow). Categories, species tags and source URLs included.",
   "language": "ru",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "license": "CC-BY-4.0",
   "attribution": "BioVet veterinary clinic network, Moscow — https://bio.vet",
   "reviewed_by": "About 1 360 of 3 736 pairs belong to pages signed off by BioVet veterinarians in review rounds since August 2026, about 1 570 to pages with an earlier review date; the rest (service pages, clinic information) have not been through a review round yet. Control sample re-read by BioVet veterinarians on 25 Aug 2026 — 3 corrections, applied to the dataset and the source articles.",
@@ -50,6 +50,11 @@
     "version": "1.4.1",
     "date": "2026-12-23",
     "changes": "Safety fix, 165 answers. When signs are life-threatening, these answers now tell owners to take the pet straight to the nearest clinic: a home-visit vet needs 2–3 hours to arrive. Earlier wording offered a home visit, or advised only to phone, book an appointment or keep watching, even for signs such as laboured breathing, seizures, injury, poisoning, paralysed legs or, in cats, inability to urinate. Aligned with the network's vet-approved triage table: the pet has to go at once if contractions or active straining last more than one hour without a newborn (one answer said 2–4 hours), if a cat strains but passes no urine (one answer said after 24 hours), or if a rabbit or rodent has neither eaten nor passed droppings for several hours (some answers said 6 to 24 hours). One question reworded. No ids changed, no pairs added or removed."
+   },
+   {
+    "version": "1.4.2",
+    "date": "2026-12-23",
+    "changes": "Eleven answers corrected. Ultrasound, ECG, heart ultrasound and blood-pressure measurement are done at the clinic; a home-visit vet examines the pet, takes samples and refers it to the clinic. Castrating a cat: the home-visit service can do it for a young, healthy cat, but the clinic is the safer place, with oxygen and resuscitation at hand. Answers also tell owners to go straight to the clinic if the pet breathes with difficulty, collapses or cannot urinate; two answers from article pages (rat poison eaten days ago, de-icing salt) are brought in line with those pages. No ids changed, no pairs added or removed."
    }
   ]
  },
@@ -5754,7 +5759,7 @@
   {
    "id": "uslugi-geriatricheskiy-osmotr-zhivotnyh-4",
    "question": "Можно ли вызвать врача на дом для пожилого питомца?",
-   "answer": "Да, при необходимости возможен выезд на дом, чтобы снизить стресс от поездки. Доступность услуги и набор процедур, которые можно выполнить на дому, уточняйте при записи.",
+   "answer": "Да, если угрозы жизни нет, а дорога для питомца тяжела: врач партнёрской выездной службы приедет, осмотрит его и возьмёт анализы. УЗИ, ЭхоКГ и измерение давления делаем в клинике.",
    "species": "general",
    "category": "services",
    "source_url": "https://bio.vet/uslugi/geriatricheskiy-osmotr-zhivotnyh.html",
@@ -5790,7 +5795,7 @@
   {
    "id": "uslugi-kardiologicheskoe-obsledovanie-4",
    "question": "Можно ли вызвать кардиолога на дом?",
-   "answer": "Часть обследования возможно провести на дому, что снижает стресс у животного. Полную эхокардиографию, как правило, выполняют в клинике. Возможность и условия выезда уточняйте при записи.",
+   "answer": "Кардиолог принимает в клинике: ЭКГ и УЗИ сердца делают там. Когда угрозы жизни нет, а везти питомца трудно, на дом приедет врач партнёрской выездной службы: проведёт осмотр, возьмёт анализы и при необходимости направит к кардиологу. Если питомец тяжело дышит или теряет сознание, сразу везите его в ближайшую клинику.",
    "species": "general",
    "category": "services",
    "source_url": "https://bio.vet/uslugi/kardiologicheskoe-obsledovanie.html",
@@ -5880,7 +5885,7 @@
   {
    "id": "uslugi-dispanserizaciya-zhivotnyh-3",
    "question": "Можно ли пройти диспансеризацию на дому?",
-   "answer": "Да, осмотр и забор анализов часто можно провести на дому. Однако УЗИ и ряд инструментальных исследований обычно требуют оборудования клиники — врач подскажет, что удобнее сделать на выезде, а что в клинике.",
+   "answer": "Частично: осмотр и забор анализов можно провести на дому. УЗИ, ЭКГ и другие исследования на аппаратах делаем в клинике.",
    "species": "general",
    "category": "services",
    "source_url": "https://bio.vet/uslugi/dispanserizaciya-zhivotnyh.html",
@@ -17580,7 +17585,7 @@
   {
    "id": "koshki-ekg-koshki-4",
    "question": "Можно ли вызвать врача с ЭКГ на дом?",
-   "answer": "Да. Портативное оборудование позволяет снять кардиограмму на дому, что особенно полезно для пожилых и пугливых кошек. Записаться на выезд или уточнить детали можно по телефону 8 (495) 323-71-71 или через раздел контакты.",
+   "answer": "ЭКГ снимают в клинике. Когда угрозы жизни нет, а везти кошку трудно, врач партнёрской выездной службы осмотрит её дома, возьмёт анализы и выпишет направление на ЭКГ в удобный филиал. Записаться на ЭКГ или вызвать врача можно круглосуточно по телефону 8 (495) 323-71-71. Если кошка дышит тяжело или с открытым ртом, упала в обморок, у неё посинели дёсны или язык либо внезапно ослабли задние лапы, врача дома не ждите — сразу везите её в ближайшую клинику.",
    "species": "cat",
    "category": "services",
    "source_url": "https://bio.vet/uslugi/koshki/ekg-koshki.html",
@@ -18012,7 +18017,7 @@
   {
    "id": "ekzoty-lechenie-enotov-3",
    "question": "Можно ли вызвать врача к еноту на дом?",
-   "answer": "Да, если угрозы жизни нет: выезд на дом удобен, когда поездка в клинику для питомца слишком стрессовая. При травме, отравлении или судорогах врача не ждите — сразу везите енота в ближайшую клинику. Учтите, что часть диагностики (например, УЗИ или сложные анализы) точнее выполнить в клинике, где есть лаборатория и оборудование.",
+   "answer": "Да, если угрозы жизни нет: выезд на дом удобен, когда поездка в клинику для питомца слишком стрессовая. При травме, отравлении или судорогах врача не ждите — сразу везите енота в ближайшую клинику. УЗИ и другие исследования на аппаратах делают в клинике, где есть лаборатория и оборудование.",
    "species": "general",
    "category": "services",
    "source_url": "https://bio.vet/uslugi/ekzoty/lechenie-enotov.html",
@@ -30630,7 +30635,7 @@
   {
    "id": "uslugi-vyzov-veterinara-na-dom-4",
    "question": "Что врач может сделать на дому, а что только в клинике?",
-   "answer": "На дому врач проводит осмотр, берёт анализы, ставит уколы и капельницы, обрабатывает раны, делает прививки и чипирование, оказывает первую помощь и при необходимости проводит эвтаназию. УЗИ, операции, реанимация и стационар — только в клинике, поэтому при угрозе жизни питомца везут туда сразу. Если клиника понадобится после осмотра, врач выпишет направление в ближайший филиал.",
+   "answer": "На дому врач проводит осмотр, берёт анализы, ставит уколы и капельницы, обрабатывает раны, делает прививки и чипирование, оказывает первую помощь и при необходимости проводит эвтаназию. Молодого здорового кота он может и кастрировать, но лучше делать это в клинике: там есть кислород и реанимация. УЗИ, ЭКГ, остальные операции, реанимация и стационар — только в клинике, поэтому при угрозе жизни питомца везут туда сразу. Если клиника понадобится после осмотра, врач выпишет направление в ближайший филиал.",
    "species": "general",
    "category": "services",
    "source_url": "https://bio.vet/uslugi/vyzov-veterinara-na-dom.html",
@@ -31116,7 +31121,7 @@
   {
    "id": "koshki-uzi-bryushnoy-polosti-koshki-5",
    "question": "Можно ли вызвать врача с УЗИ на дом для кошки?",
-   "answer": "Нет, УЗИ делают только в клинике. На дому врач партнёрской выездной службы осмотрит кошку, возьмёт анализы, поставит укол или капельницу, а на УЗИ выпишет направление в ближайший филиал. Вызвать врача можно круглосуточно по телефону 8 (495) 323-71-71.",
+   "answer": "Нет, УЗИ делают только в клинике. Если угрозы жизни нет, а везти кошку трудно, врач партнёрской выездной службы осмотрит её дома, возьмёт анализы, поставит укол или капельницу, а на УЗИ выпишет направление в удобный филиал. Вызвать врача можно круглосуточно по телефону 8 (495) 323-71-71. Если кошка не может помочиться, ей трудно дышать или рвота не прекращается, врача дома не ждите — сразу везите её в ближайшую клинику.",
    "species": "cat",
    "category": "services",
    "source_url": "https://bio.vet/uslugi/koshki/uzi-bryushnoy-polosti-koshki.html",
@@ -31296,7 +31301,7 @@
   {
    "id": "koshki-kastratsiya-kota-5",
    "question": "Можно ли вызвать врача для кастрации кота на дом?",
-   "answer": "Плановую кастрацию «БиоВет» рекомендует проводить в клинике — нужны стерильная операционная и контроль наркоза. На дому выполняют осмотр, забор анализов и подготовку. Уточнить формат и записаться: 8(495)323-71-71.",
+   "answer": "Да, врач партнёрской выездной службы может кастрировать кота дома, но лучше делать это в клинике: если кот плохо перенесёт наркоз, там под рукой кислород и реанимация, а дома их нет. На дому операция подходит только молодому здоровому коту. Если коту больше 7 лет, у него больное сердце или не опустилось яичко (крипторхизм), его оперируют только в клинике. Цена на дому — по прайсу выездной службы, её назовёт диспетчер. Записаться в клинику или вызвать врача: 8 (495) 323-71-71.",
    "species": "cat",
    "category": "services",
    "source_url": "https://bio.vet/uslugi/koshki/kastratsiya-kota.html",
@@ -31809,7 +31814,7 @@
   {
    "id": "napravleniya-hirurgiya-6",
    "question": "Можно ли провести операцию на дому?",
-   "answer": "Нет — полостные и плановые операции требуют стерильной операционной, наркозного аппарата и анестезиолога. На дому врач выезжает для осмотра, перевязок, снятия швов и забора анализов; саму операцию выполняют в клинике.",
+   "answer": "Почти всегда нет: операции требуют стерильной операционной, наркозного аппарата и анестезиолога, поэтому их делают в клинике. Исключение — кастрация молодого здорового кота: врач партнёрской выездной службы может сделать её дома, но лучше — в клинике, там есть кислород и реанимация. Ещё на дому врач осматривает питомца, делает перевязки, снимает швы и берёт анализы.",
    "species": "general",
    "category": "services",
    "source_url": "https://bio.vet/napravleniya/hirurgiya/",
@@ -33249,7 +33254,7 @@
   {
    "id": "faq-sobaka-sela-krysinyy-yad-4",
    "question": "Собака съела отраву от крыс несколько дней назад и чувствует себя хорошо — можно не ехать?",
-   "answer": "Нет. При антикоагулянтах это как раз то время, когда начинаются кровотечения, а хорошее самочувствие ничего не гарантирует. Позвоните в клинику: врач осмотрит собаку и проверит свёртываемость крови — анализ скажет больше, чем её поведение.",
+   "answer": "Нет. При антикоагулянтах это как раз то время, когда начинаются кровотечения, а хорошее самочувствие ничего не гарантирует. Сразу везите собаку в ближайшую клинику, с дороги позвоните. Врач осмотрит её и проверит свёртываемость крови — анализ скажет больше, чем её поведение.",
    "species": "dog",
    "category": "simptomy",
    "source_url": "https://bio.vet/wiki/simptomy/sobaki/sobaka-sela-krysinyy-yad/",
@@ -33459,7 +33464,7 @@
   {
    "id": "faq-lapy-sobaki-zimoy-4",
    "question": "Что будет, если собака слизала реагент?",
-   "answer": "Обычно ничего серьёзного: слюнотечение, иногда разовая рвота. Если рвота повторяется, есть диарея, сильная жажда, вялость или собака съела много реагента, звоните в клинику: 8 (495) 323-71-71.",
+   "answer": "Обычно ничего серьёзного: слюнотечение, иногда разовая рвота. Если рвота повторяется, есть диарея, сильная жажда или вялость, сразу везите собаку в ближайшую клинику, с дороги позвоните: 8 (495) 323-71-71. Если она съела много реагента, но таких признаков пока нет, позвоните в клинику.",
    "species": "dog",
    "category": "uhod",
    "source_url": "https://bio.vet/wiki/uhod/sobaki/lapy-sobaki-zimoy/",
